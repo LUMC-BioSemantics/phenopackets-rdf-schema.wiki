@@ -14,7 +14,7 @@ The semantic data model is presented below describing some of these 18 phenopack
 
 
 ### Blocks
-  * [Individual](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema)
+  * [Individual](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/Individual)
 
 
 
