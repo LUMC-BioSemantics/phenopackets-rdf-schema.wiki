@@ -19,4 +19,4 @@ The semantic data model is presented below describing some of these 18 phenopack
 
 
 ## Feedback
-Your feedback is more than welcome it will help us improve our semantic data model. Please use [github issues](https://github.com/ejp-rd-vp/ERN-common-data-elements/issues) to provide your feedback. If you are new to github please see [this video](https://www.youtube.com/watch?v=TJlYiMp8FuY) to know more about github issues.
+Your feedback is more than welcome it will help us improve our semantic data model. Please use [github issues](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/issues) to provide your feedback. If you are new to github please see [this video](https://www.youtube.com/watch?v=TJlYiMp8FuY) to know more about github issues.
