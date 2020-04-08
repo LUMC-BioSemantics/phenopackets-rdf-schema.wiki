@@ -1,6 +1,10 @@
 ### Semantic model figure
 
--TODO--
+<p align="center">
+    <a href="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/individual_sex.png" target="_blank">
+        <img src="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/individual_sex.png">
+    </a>
+</p>
 
 ***
 
