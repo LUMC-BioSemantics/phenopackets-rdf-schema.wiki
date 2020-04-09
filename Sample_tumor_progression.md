@@ -1,8 +1,8 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/individual_id.png" target="_blank">
-        <img src="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/individual_id.png">
+    <a href="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/sample_tumorprogression.png" target="_blank">
+        <img src="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/sample_tumorprogression.png">
     </a>
 </p>
 
@@ -23,16 +23,18 @@
 ```ttl
 @prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix dct: <http://purl.org/dc/terms/> .
+@prefix LNC: <http://purl.bioontology.org/ontology/LNC/> .
+@prefix sio: <http://semanticscience.org/resource/> .
 
-:individual1 a obo:NCBITaxon_9606.
 
-:individual1_id1 a obo:NCIT_C25364; # Identifier
-  dct:identifier "patient:0";
-  obo:IAO_0000219 :individual1.
 
-:individual1_alt_id1 a obo:NCIT_C90353; # Alternative identifier
-  dct:identifier "patient:0 alt id";
-  obo:IAO_0000219 :individual1.
+:sample1 a obo:NCIT_C43412;
+ sio:SIO_000008  :tumor_progression1 .
+
+:tumor_progression1
+    a sio:SIO_000614; # attribute
+    sio:SIO_000332 obo:NCIT_C17609; # is about
+    sio:SIO_000300 obo:NCIT_C19151 . # has value (metastatsis)
+
 ```
 
