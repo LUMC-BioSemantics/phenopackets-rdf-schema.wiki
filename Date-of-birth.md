@@ -23,7 +23,8 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 }
 
 :birthDateShape IRI {
-  a [obo:NCIT_C68615 sio:SIO_000614];
+  a [sio:SIO_000614];
+  sio:SIO_000332 obo:NCIT_C68615; 
   sio:SIO_000300 xsd:dateTime;
 
 }
