@@ -11,7 +11,22 @@
 ### ShEx
 
 ``` ShEx
--TODO--
+PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+
+:individualShape IRI {
+  a [obo:NCBITaxon_9606]
+  sio:SIO_000008 :birthDateShape
+}
+
+:birthDateShape IRI {
+  a [obo:NCIT_C68615 sio:SIO_000614];
+  sio:SIO_000300 xsd:dateTime;
+
+}
 
 ```
 
