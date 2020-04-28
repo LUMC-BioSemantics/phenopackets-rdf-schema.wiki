@@ -37,7 +37,6 @@ PREFIX sio: <http://semanticscience.org/resource/>
 ```ttl
 @prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix dct: <http://purl.org/dc/terms/> .
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
