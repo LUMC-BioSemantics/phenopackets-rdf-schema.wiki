@@ -13,22 +13,20 @@
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 
 :individualShape IRI {
-  a [obo:NCBITaxon_9606]
-  sio:SIO_000008 :genderShape
+  a [obo:NCBITaxon_9606];
+  sio:SIO_000008 @:sexShape
 }
 
-:genderShape IRI {
+:sexShape IRI {
   a [sio:SIO_000614];
-  sio:SIO_000332 obo:NCIT_C28421;
-  sio:SIO_000300 [obo:NCIT_C46113 obo:NCIT_C46112 obo:NCIT_C17998 obo:NCIT_C45908  ];
+  sio:SIO_000332 [obo:NCIT_C28421];
+  sio:SIO_000300 [obo:NCIT_C46113 obo:NCIT_C46112 obo:NCIT_C17998 obo:NCIT_C45908];
 }
-
-
 ```
 
 ***
