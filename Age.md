@@ -12,23 +12,20 @@
 ### ShEx
 
 ``` ShEx
-
 PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-
+PREFIX sio: <http://semanticscience.org/resource/>
 
 :individualShape IRI {
-  a [obo:NCBITaxon_9606]
-  sio:SIO_000008 :ageShape
+  a [obo:NCBITaxon_9606];
+  sio:SIO_000008 @:ageShape
 }
 
 :ageShape IRI {
   a [sio:SIO_000614];
-  sio:SIO_000332 obo:NCIT_C25150;  
+  sio:SIO_000332 [obo:NCIT_C25150];  
   sio:SIO_000300 xsd:string;
-
 }
 ```
 
