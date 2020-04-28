@@ -46,6 +46,5 @@ PREFIX sio: <http://semanticscience.org/resource/>
 :age1 a sio:SIO_000614; # attribute
  sio:SIO_000332 obo:NCIT_C25150; # is about
   sio:SIO_000300 "P25Y3M2D"^^xsd:string . # has value
-
 ```
 
