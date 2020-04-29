@@ -14,17 +14,17 @@
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 :sampleShape IRI {
   a [obo:NCIT_C43412];
-  dcterms:description xsd:string
+  dct:description xsd:string
  }
 
 :sampleIdShape IRI{
  a obo:NCIT_C25364;
- dcterms:identifier xsd:string;
+ dct:identifier xsd:string;
  obo:IAO_0000219 @:sampleShape
 }
 ```
