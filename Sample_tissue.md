@@ -18,9 +18,9 @@ PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/>
 
 :sampleShape IRI {
   a [obo:NCIT_C43412];
-  sio:SIO_000008  :sampleTissueShape
+  sio:SIO_000008  @:sampleTissueShape
 }
-:sampleTissueShapeShape IRI {
+:sampleTissueShape IRI {
   a [sio:SIO_000614];
   sio:SIO_000332 [obo:NCIT_C19697];  
   sio:SIO_000300 /^http:\/\/purl.obolibrary.org\/obo\/UBERON_/
@@ -41,7 +41,7 @@ sio:SIO_000008  :sample_tissue1 .
 
 :sample_tissue1
     a sio:SIO_000614; # attribute
-    sio:SIO_000332 obo:NCIT_C17609; # is about
+    sio:SIO_000332 obo:NCIT_C19697; # is about
     sio:SIO_000300 obo:UBERON_0004260. # has value (upper arm blood vessel)
 ```
 
