@@ -6,3 +6,4 @@ We split the fields of `Sample` into several rdf models. Central node to all the
 )
 * [Sample: tumor growth](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/Sample-tumor-growth)
 * [Sample: tissue](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/Sample_tissue)
+* [Sample: phenotypic feature](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/sample_phenotypic_feature)
