@@ -10,7 +10,20 @@
 ### ShEx
 
 ``` 
-TODO
+PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX sio: <http://semanticscience.org/resource/>
+
+:sampleShape IRI {
+  a [obo:NCIT_C43412];
+  sio:SIO_000008  @:samplePFShape
+}
+:samplePFShape IRI {
+  a [sio:SIO_000614];
+  sio:SIO_000332 [obo:ncit_C16977];  
+  sio:SIO_000300 [/^http:\/\/purl.obolibrary.org\/obo\/HP_/ /^http:\/\/www.orpha.net\/ORDO\/Orphanet_/ ] ;
+  dct:Description xsd:string;
+}
 ```
 
 ***
@@ -29,7 +42,7 @@ TODO
 :phenotypicfeature1 a sio:SIO_000614; # attribute
     sio:SIO_000332  obo:ncit_C16977 ; # is about
     sio:SIO_000300 obo:HP_0001249 ; # has value
-    dct:Description ìDescription of phenotypefeature1î #description;
+    dct:Description ‚ÄúDescription of phenotypefeature1‚Äù #description;
 
 ```
 
