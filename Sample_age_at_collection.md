@@ -27,8 +27,6 @@ PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/>
   sio:SIO_000332 [lnc:MTHU016624];  
   sio:SIO_000300 xsd:string;
 }
-
-
 ```
 
 ***
