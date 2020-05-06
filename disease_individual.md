@@ -43,5 +43,6 @@ PREFIX sio: <http://semanticscience.org/resource/>
 obo:ERO_0002100 :disease1.
 
 :disease1 a obo:ncit_C2991 ;
-sio:SIO_000300 ordo:710.```
+sio:SIO_000300 ordo:710.
+```
 
