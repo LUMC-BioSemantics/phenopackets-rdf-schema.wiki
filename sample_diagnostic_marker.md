@@ -21,8 +21,7 @@ PREFIX sio: <http://semanticscience.org/resource/>
 :sampleDMShape IRI {
   a [sio:SIO_000614];
   sio:SIO_000332 [obo:ncit_C15607];  
-  sio:SIO_000300 [/^http:\/\/purl.obolibrary.org\/obo\/NCIT_/] ;
-  dct:Description xsd:string;
+  sio:SIO_000300 [/^http:\/\/purl.obolibrary.org\/obo\/NCIT_/] 
 }
 ```
 
