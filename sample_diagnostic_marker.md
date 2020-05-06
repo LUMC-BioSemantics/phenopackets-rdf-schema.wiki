@@ -20,8 +20,8 @@ PREFIX sio: <http://semanticscience.org/resource/>
 }
 :sampleDMShape IRI {
   a [sio:SIO_000614];
-  sio:SIO_000332 [obo:ncit_C15607];  
-  sio:SIO_000300 [/^http:\/\/purl.obolibrary.org\/obo\/NCIT_/]  # Should be a subclass of NCIT:C25294 (Laboratory Procedure)
+  sio:SIO_000332 [obo:NCIT_C15607];  
+  sio:SIO_000300 /^http:\/\/purl.obolibrary.org\/obo\/NCIT_/ # Should be a subclass of NCIT:C25294 (Laboratory Procedure)
 }
 ```
 
@@ -39,7 +39,7 @@ sio:SIO_000008  :sample_diagnosticmarker1 .
 
 :sample_diagnosticmarker1
     a sio:SIO_000614; # attribute
-    sio:SIO_000332 obo:ncit_C15607; # is about
-    sio:SIO_000300 obo:ncit_C68748. # has value ((HER2/Neu Positive))
+    sio:SIO_000332 obo:NCIT_C15607; # is about
+    sio:SIO_000300 obo:NCIT_C68748. # has value ((HER2/Neu Positive))
 ```
 
