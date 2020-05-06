@@ -18,12 +18,12 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX sio: <http://semanticscience.org/resource/>
 
 :diseaseShape IRI {
-  a [obo:ncit_C2991];
+  a [obo:NCIT_C2991];
   sio:SIO_000008  @:diseaseOnsetShape
 }
 :diseaseOnsetShape IRI {
   a [sio:SIO_000614];
-  sio:SIO_000332 [obo:ncit_C25279];  
+  sio:SIO_000332 [obo:NCIT_C25279];  
   sio:SIO_000300 xsd:string;
 }
 ```
@@ -38,12 +38,11 @@ PREFIX sio: <http://semanticscience.org/resource/>
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-:disease1 a obo:ncit_C2991;
+:disease1 a obo:NCIT_C2991;
  sio:SIO_000008  :diseaseonset1 .
 
 :diseaseonset1 a sio:SIO_000614; # attribute
-    sio:SIO_000332 NCIT_C25279; # is about
+    sio:SIO_000332 obo:NCIT_C25279; # is about
     sio:SIO_000300 "P25Y3M2D"^^xsd:string . # has value
-
 ```
 
