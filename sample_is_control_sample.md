@@ -20,8 +20,8 @@ PREFIX sio: <http://semanticscience.org/resource/>
 }
 :sampleControlShape IRI {
   a [sio:SIO_000614];
-  sio:SIO_000332 [obo:ncit_C61299];  
-  sio:SIO_000300 [obo:ncit_C68850 obo:ncit_C68851]  # True or false
+  sio:SIO_000332 [obo:NCIT_C61299];  
+  sio:SIO_000300 [obo:NCIT_C68850 obo:NCIT_C68851]  # True or false
 }
 ```
 
@@ -35,12 +35,11 @@ PREFIX sio: <http://semanticscience.org/resource/>
 @prefix sio: <http://semanticscience.org/resource/> .
 
 :sample1 a obo:NCIT_C43412;
-sio:SIO_000008  :sample_diagnosticmarker1 .
+sio:SIO_000008  :sample_is_control_sample1 .
 
 :sample_is_control_sample1
     a sio:SIO_000614; # attribute
-    sio:SIO_000332 obo:ncit_C61299; # is about
-    sio:SIO_000300 obo:ncit_C68850. # has value (true or false)
-
+    sio:SIO_000332 obo:NCIT_C61299; # is about
+    sio:SIO_000300 obo:NCIT_C68850. # has value (true or false)
 ```
 
