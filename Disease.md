@@ -1,2 +1,2 @@
 We split the fields of `Disease` into several rdf models. The central node to all these models is the 'Disease'. The models are list below.
-* [Disease: Identifier](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/disease-identifier)
+* [Disease: Individual](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/disease_individual)
