@@ -18,9 +18,9 @@ PREFIX sio: <http://semanticscience.org/resource/>
 
 :sampleShape IRI {
   a [obo:NCIT_C43412];
-  sio:SIO_000008 :tumorGradeShape
+  sio:SIO_000008 @:tumorGradeShape
 }
-::tumorGradeShape IRI {
+:tumorGradeShape IRI {
   a [sio:SIO_000614];
   sio:SIO_000332 [obo:NCIT_C18000];  
   sio:SIO_000300 [obo:NCIT_C62674]
