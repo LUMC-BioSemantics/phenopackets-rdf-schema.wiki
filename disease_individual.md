@@ -18,15 +18,14 @@ PREFIX sio: <http://semanticscience.org/resource/>
 
 
 :individualShape IRI {
-  a obo:NCBITaxon_9606 ;
-  ERO_0002100 @:diseaseShape 
+  a [obo:NCBITaxon_9606] ;
+  obo:ERO_0002100 @:diseaseShape 
 }
 
 :diseaseShape IRI {
   a [obo:ncit_C2991];
   sio:SIO_000300 /^http:\/\/www.orpha.net\/ORDO\/Orphanet_/  
  }
-
 ```
 
 ***
@@ -38,13 +37,11 @@ PREFIX sio: <http://semanticscience.org/resource/>
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix ordo: <http://www.orpha.net/ORDO/Orphanet_> .
-@prefix 
+
 
 :individual1 a obo:NCBITaxon_9606;
-ERO_0002100 :disease1.
+obo:ERO_0002100 :disease1.
 
 :disease1 a obo:ncit_C2991 ;
-sio:SIO_000300 ordo:710.
-
-```
+sio:SIO_000300 ordo:710.```
 
