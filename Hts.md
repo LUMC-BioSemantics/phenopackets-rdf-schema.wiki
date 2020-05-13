@@ -1,0 +1,1 @@
+We split the fields of Hts into several rdf models. Central node to all these models is the 'Sample'. The models are list below.
