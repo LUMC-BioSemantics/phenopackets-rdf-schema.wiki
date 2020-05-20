@@ -17,6 +17,7 @@ The semantic data model is presented below describing some of these 18 phenopack
   * [Individual](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/Individual)
   * [Sample](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/Sample)
   * [Disease](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/Disease)
+  * [HTSFile](https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/wiki/Hts
  
 
 
