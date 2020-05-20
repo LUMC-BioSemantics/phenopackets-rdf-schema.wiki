@@ -19,17 +19,16 @@ PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/>
 
 :sampleShape IRI {
   a [obo:NCIT_C43412];
-  sio:SIO_000008  @:procedureShape
+  sio:SIO_000253  @:bodysiteShape
 }
+
 :procedureShapeShape IRI {
-  a [sio:SIO_000614];
-  sio:SIO_000332 obo:NCIT_C18020;  
-  sio:SIO_000300 /^http:\/\/purl.obolibrary.org\/obo\/NCIT_/;
-  sio:SIO_000253 @:bodysiteShape
+  a /^http:\/\/purl.obolibrary.org\/obo\/NCIT_/;
+  sio:SIO_001403 @:sampleShape
 }
 :bodysiteShape IRI {
  a [lnc:MTHU017829];
- sio:SIO_000300 /^http:\/\/purl.obolibrary.org\/obo\/UBERON_/
+ sio:SIO_000300 /^http:\/\/purl.obolibrary.org\/obo\/UBERON_/ 
 }
 ```
 
@@ -44,15 +43,13 @@ PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/>
 @prefix lnc: <http://purl.bioontology.org/ontology/LNC/MTHU017829> 
 
 :sample1 a obo:NCIT_C43412;
-sio:SIO_000008  :procedure1 .
+sio:SIO_000253  :bodySite1 .
 
 :procedure1
-    a sio:SIO_000614; # attribute
-    sio:SIO_000332 obo:NCIT_C18020; # is about (Diagnostic procedure)
-    sio:SIO_000300 obo:NCIT_C28743. # has value (Punch biopsy)
-    sio:SIO_000253 :bodysite1 .
+    a obo:NCIT_C28743; # attribute
+     sio:SIO_001403 :sample1. # is associated with
 
-:bodysite1
-   a lnc:MTHU017829; #(body site)
-   sio:SIO_000300 obo:UBERON_0003403 . 
+:bodySite1
+rdf:type obo:FMA_50707
+sio:SIO_000300 obo:UBERON_0003403  
 ```
