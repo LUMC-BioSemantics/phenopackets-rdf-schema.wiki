@@ -28,9 +28,9 @@ PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/>
   sio:SIO_000253 @:bodysiteShape
 }
 :bodysiteShape IRI {
- a [lnc:MTHU017829]
+ a [lnc:MTHU017829];
+ sio:SIO_000300 /^http:\/\/purl.obolibrary.org\/obo\/UBERON_/
 }
-
 ```
 
 ***
@@ -50,7 +50,9 @@ sio:SIO_000008  :procedure1 .
     a sio:SIO_000614; # attribute
     sio:SIO_000332 obo:NCIT_C18020; # is about (Diagnostic procedure)
     sio:SIO_000300 obo:NCIT_C28743. # has value (Punch biopsy)
-    sio:SIO_000253 obo:UBERON_0003403
+    sio:SIO_000253 :bodysite1 .
 
-obo:UBERON_0003403 rdf:type lnc:MTHU017829 (body site)
+:bodysite1
+   a lnc:MTHU017829; #(body site)
+   sio:SIO_000300 obo:UBERON_0003403 . 
 ```
