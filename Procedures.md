@@ -40,16 +40,14 @@ PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/>
 @prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
-@prefix lnc: <http://purl.bioontology.org/ontology/LNC/MTHU017829> 
+@prefix lnc: <http://purl.bioontology.org/ontology/LNC/> .
 
 :sample1 a obo:NCIT_C43412;
 sio:SIO_000253  :bodySite1 .
 
-:procedure1
-    a obo:NCIT_C28743; # attribute
+:procedure1 a obo:NCIT_C28743; # attribute
      sio:SIO_001403 :sample1. # is associated with
 
-:bodySite1
-rdf:type obo:FMA_50707
-sio:SIO_000300 obo:UBERON_0003403  
+:bodySite1 a lnc:MTHU017829;
+sio:SIO_000300 obo:UBERON_0003403 .  
 ```
