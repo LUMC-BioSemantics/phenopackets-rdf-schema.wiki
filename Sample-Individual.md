@@ -31,12 +31,8 @@ PREFIX sio: <http://semanticscience.org/resource/>
 
 :sampleShape IRI {
   a [obo:NCIT_C43412];
-  sio:SIO_001403 :individualShape.
+  sio:SIO_001403 IRI.
  }
-
-:individualShape IRI {
-  a [obo:NCBITaxon_9606]
-}
 
 ```
 
