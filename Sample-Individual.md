@@ -16,7 +16,7 @@
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
 
-:sample1 a  obo:NCIT:C43412 ;
+:sample1 a  obo:NCIT_C43412 ;
 sio:SIO_001403 :individual1.
 ```
 
@@ -31,8 +31,10 @@ PREFIX sio: <http://semanticscience.org/resource/>
 
 :sampleShape IRI {
   a [obo:NCIT_C43412];
-  sio:SIO_001403 IRI.
+  sio:SIO_001403 @:individualShape
  }
+:individualShape IRI {
+}
 
 ```
 
