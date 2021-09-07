@@ -1,10 +1,29 @@
 ### Semantic model figure
 
 <p align="center">
-    <a href="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/sample_tumorgrowth.png" target="_blank">
-        <img src="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/sample_tumorgrowth.png">
+    <a href="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/sample_tg.png" target="_blank">
+        <img src="https://github.com/LUMC-BioSemantics/phenopackets-rdf-schema/blob/master/images/sample_tg.png">
     </a>
 </p>
+
+
+***
+
+### Example turtle
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+
+:sample1 a obo:OBI_0100051;
+ sio:SIO_000008  :tumor_grade1 .
+
+:tumor_grade1
+    a sio:SIO_000614; # attribute
+    sio:SIO_000332 obo:NCIT_C18000; # is about
+    sio:SIO_000300 obo:NCIT_C62674 . # has value
+```
 
 
 ***
@@ -25,26 +44,5 @@ PREFIX sio: <http://semanticscience.org/resource/>
   sio:SIO_000332 [obo:NCIT_C18000];  
   sio:SIO_000300 [obo:NCIT_C62674]
 }
-```
-
-***
-
-### Example turtle
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-
-
-
-:sample1 a obo:NCIT_C43412;
- sio:SIO_000008  :tumor_grade1 .
-
-:tumor_grade1
-    a sio:SIO_000614; # attribute
-    sio:SIO_000332 obo:NCIT_C18000; # is about
-    sio:SIO_000300 obo:NCIT_C62674 . # has value
-
 ```
 
