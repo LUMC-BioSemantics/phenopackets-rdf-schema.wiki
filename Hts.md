@@ -12,6 +12,33 @@ We used [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat/)  to describ
 
 ***
 
+### Example turtle
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:sample1 a obo:OBI_0100051. # specimen
+
+:distribution1 a dcat:Distribution;
+    sio:SIO_001403 :sample1; # associated with
+    dct:description "Matched normal germline sample";
+    dcat:downloadURL <https://example.com/some-vcf>;
+    dct:format <http://edamontology.org/format_3016> .
+
+:genomeAssembly1 a obo:SO_0001505;
+  sio:SIO_001403 <https://example.com/some-vcf>;
+  rdfs:label "GRCh38" . 	
+```
+
+
+***
+
 ### ShEx
 
 ``` ShEx
@@ -47,29 +74,4 @@ PREFIX phenordf: <http://purl.org/ejp-rd/phenopackets-rdf-schema/resources/rdf/>
 }
 ```
 
-***
-
-### Example turtle
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-@prefix dct: <http://purl.org/dc/terms/> .
-@prefix dcat: <http://www.w3.org/ns/dcat#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-:sample1 a obo:NCIT_C43412.
-
-:distribution1 a dcat:Distribution;
-    sio:SIO_001403 :sample1; # associated with
-    dct:description "Matched normal germline sample";
-    dcat:downloadURL <https://opensnp.org/data/60.23andme-exome-vcf.231?1341012444>;
-    dct:format <http://edamontology.org/format_3016> .
-
-:genomeAssembly1 a obo:SO_0001505;
-  sio:SIO_001403 <https://opensnp.org/data/60.23andme-exome-vcf.231?1341012444>;
-  rdfs:label "GRCh38" . 	
-```
 
