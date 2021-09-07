@@ -31,7 +31,7 @@
 
 ### ShEx
 
-``` 
+``` shex
 PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
@@ -39,7 +39,7 @@ PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/> 
 
 :sampleShape IRI {
-  a [obo:NCIT_C43412];
+  a [obo:OBI_0100051];
   sio:SIO_000008  :ageAtCollectionShape
 }
 :ageAtCollectionShape IRI {
