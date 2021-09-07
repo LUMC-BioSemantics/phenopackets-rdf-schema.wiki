@@ -9,6 +9,27 @@
 
 ***
 
+### Example turtle
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+:biosample_ a obo:OBI_0100051 ; # specimen
+    dcterms:description  "Description of the sample" .
+
+:biosample_id_ a sio:SIO_000115; # type identifier
+    sio:SIO_000020 :biosample_ ; # denotes
+    sio:SIO_000300 "sample1"^^xsd:string .
+
+```
+
+
+***
+
 ### ShEx
 
 ``` ShEx
@@ -29,22 +50,4 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 }
 ```
 
-***
-
-### Example turtle
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
-
-:sample1 a obo:NCIT_C43412 ;				
-dcterms:description  "Description of the sample" .
-
-
-:sample1_id1 a obo:NCIT_C25364; # Identifier
-  dcterms:identifier "sample1";
-  obo:IAO_0000219 :sample1.
-
-```
 
