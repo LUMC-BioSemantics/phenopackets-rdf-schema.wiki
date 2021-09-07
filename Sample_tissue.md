@@ -7,6 +7,24 @@
 
 ***
 
+### Example turtle
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+
+:sample1 a obo:OBI_0100051;
+sio:SIO_000008  :sample_tissue1 .
+
+:sample_tissue1
+    a sio:SIO_000614; # attribute
+    sio:SIO_000332 obo:NCIT_C19697; # is about
+    sio:SIO_000300 obo:UBERON_0004260. # has value (upper arm blood vessel)
+```
+
+***
+
 ### ShEx
 
 ``` 
@@ -25,23 +43,5 @@ PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/>
   sio:SIO_000332 [obo:NCIT_C19697];  
   sio:SIO_000300 /^http:\/\/purl.obolibrary.org\/obo\/UBERON_/
 }
-```
-
-***
-
-### Example turtle
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-
-:sample1 a obo:NCIT_C43412;
-sio:SIO_000008  :sample_tissue1 .
-
-:sample_tissue1
-    a sio:SIO_000614; # attribute
-    sio:SIO_000332 obo:NCIT_C19697; # is about
-    sio:SIO_000300 obo:UBERON_0004260. # has value (upper arm blood vessel)
 ```
 
