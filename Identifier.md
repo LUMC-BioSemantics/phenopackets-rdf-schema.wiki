@@ -32,20 +32,17 @@
 ``` ShEx
 PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX edam: <http://edamontology.org/>
 PREFIX sio: <http://semanticscience.org/resource/>
 
-:sampleShape IRI {
-  a [obo:OBI_0100051] ;
-  dct:description xsd:string
- }
+:individualShape IRI {
+  a [sio:SIO_000498]
+}
 
-:sampleIdShape IRI{
-  a sio:SIO_000115 ;
-  sio:SIO_000020 @:sampleShape ;
-  sio:SIO_000300 xsd:string 
+:identifierShape IRI {
+  a [sio:SIO_000115 obo:NCIT_C90353];
+  sio:SIO_000300 xsd:string;
+  sio:SIO_000020 @:individualShape
 }
 ```
 
