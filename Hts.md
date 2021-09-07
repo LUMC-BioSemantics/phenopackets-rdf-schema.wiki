@@ -53,7 +53,7 @@ PREFIX edam: <http://edamontology.org/>
 PREFIX phenordf: <http://purl.org/ejp-rd/phenopackets-rdf-schema/resources/rdf/>
 
 :sampleShape IRI {
-  a [obo:NCIT_C43412]
+  a [obo:OBI_0100051]
 }
 
 :distributionShape IRI {
