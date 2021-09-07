@@ -9,6 +9,24 @@
 
 ***
 
+### Example turtle
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+
+:individual1 a sio:SIO_000498;
+  sio:SIO_000008 :diseaseStage1. # Attribute
+
+:diseaseStage1 a sio:SIO_000614; # attribute
+    sio:SIO_000332 obo:NCIT_C28108; # is about
+    sio:SIO_000300 obo:NCIT_C140963 . # has value
+```
+
+
+***
+
 ### ShEx
 
 ``` ShEx
@@ -27,20 +45,4 @@ PREFIX sio: <http://semanticscience.org/resource/>
 }
 ```
 
-***
-
-### Example turtle
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-
-:disease1 a obo:NCIT_C2991;
- sio:SIO_000008  :diseaseStage1 .
-
-:diseaseStage1 a sio:SIO_000614; # attribute
-    sio:SIO_000332 obo:NCIT_C28108; # is about
-    sio:SIO_000300 obo:NCIT_C140963 . # has value
-```
 
