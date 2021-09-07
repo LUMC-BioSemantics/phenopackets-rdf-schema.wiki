@@ -6,6 +6,25 @@
     </a>
 </p>
 
+
+***
+
+### Example turtle
+
+```ttl
+@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+:individual1 a sio:SIO_000498;
+  sio:SIO_000008 :karotypesex1 .
+
+:karotypesex1 a sio:SIO_000614; # attribute
+  sio:SIO_000332 obo:NCIT_C25215 ; # is about
+  sio:SIO_000300 "XXXY"^^xsd:string .  # has value
+```
+
 ***
 
 ### ShEx
@@ -28,21 +47,4 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 }
 ```
 
-***
-
-### Example turtle
-
-```ttl
-@prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
-
-:individual1 a obo:NCBITaxon_9606;
-  sio:SIO_000008 :karotypesex1 .
-
-:karotypesex1 a sio:SIO_000614; # attribute
-  sio:SIO_000332 obo:NCIT_C25215 ; # is about
-  sio:SIO_000300 "XXXY"^^xsd:string .  # has value
-```
 
