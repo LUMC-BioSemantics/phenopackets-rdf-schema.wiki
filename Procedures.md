@@ -32,14 +32,14 @@ sio:SIO_000300 obo:UBERON_0003403 .
 
 ### ShEx
 
-``` ShEx
+``` shex
 PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX lnc: <http://purl.bioontology.org/ontology/LNC/> 
 
 :sampleShape IRI {
-  a [obo:NCIT_C43412];
+  a [obo:OBI_0100051];
   sio:SIO_000253  @:bodysiteShape
 }
 
