@@ -11,7 +11,7 @@
 
 ### Example turtle
 
-```
+```ttl
 @prefix : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/example-rdf/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix sio: <http://semanticscience.org/resource/> .
@@ -31,20 +31,21 @@
 
 ### ShEx
 
-``` 
+```shex
 PREFIX : <http://purl.org/ejp-rd/phenopackets-rdf-schema/v010/shex/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/> 
 
 
 :individualShape IRI {
-  a [obo:NCBITaxon_9606] ;
-  obo:ERO_0002100 @:diseaseShape 
+  a [sio:SIO_000498] ;
+  sio:SIO_000008 @:diseaseShape 
 }
 
 :diseaseShape IRI {
-  a [obo:ncit_C2991];
-  sio:SIO_000300 /^http:\/\/www.orpha.net\/ORDO\/Orphanet_/  
+  a [sio:SIO_000614];
+  sio:SIO_000300 /^http:\/\/www.orpha.net\/ORDO\/Orphanet_/;
+  sio:SIO_000332 [obo:NCIT_C2991]
  }
 ```
 
